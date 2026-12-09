@@ -31,8 +31,6 @@
 
 ```
 computerstore
-├── docs/
-│   └── 新增模块实现说明.md        # 验证码 / 收藏 / 支付宝 三个模块的实现说明
 ├── src/main/java/top/year21/computerstore/
 │   ├── ComputerstoreApplication.java   # 启动类（@MapperScan）
 │   ├── controller/                     # 控制层（含 AliPayController 等）
@@ -101,10 +99,6 @@ mvn spring-boot:run
 | `t_cart` | 购物车表 |
 | `t_order` / `t_order_item` | 订单表 / 订单明细表 |
 | `t_favorites` | 收藏表 |
-
-## 模块实现说明
-
-验证码、收藏、支付宝支付三个模块的详细实现原理与代码位置，见 [docs/新增模块实现说明.md](docs/新增模块实现说明.md)。
 
 ## 关于支付宝沙箱
 

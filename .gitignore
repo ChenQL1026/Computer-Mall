@@ -36,5 +36,8 @@ logs/
 .DS_Store
 Thumbs.db
 
+# 个人学习/复习/计划类文档（统一放 D:\个人资料，不入库）
+docs/
+
 # 本地上传的头像图片（运行时生成）
 src/main/resources/static/images/img/
